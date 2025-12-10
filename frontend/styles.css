@@ -1,0 +1,60 @@
+*{box-sizing:border-box} 
+body{
+  font-family:Arial,Helvetica,sans-serif;
+  background:#f5f7fb;
+  margin:0;
+  padding:20px;
+  color:#111;
+}
+.container{
+  max-width:900px;
+  margin:30px auto;
+  padding:18px;
+  background:#fff;
+  border-radius:8px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.05);
+}
+h1{
+  margin:0 0 12px 0;
+}
+.upload{
+  display:flex;
+  gap:10px;
+  align-items:center;
+}
+.upload input[type=file]{
+  padding:6px;
+}
+.upload button{
+  padding:8px 12px;
+  border-radius:6px;
+  border:1px solid #cbd5e1;
+  background:#fff;
+  cursor:pointer;
+}
+.message{
+  margin-top:8px;
+  min-height:18px;
+}
+table{
+  width:100%;
+  border-collapse:collapse;
+  margin-top:12px;
+}
+th,td{
+  padding:10px;
+  border-bottom:1px solid #eef2f7;
+  text-align:left;
+}
+th{
+  font-weight:600;
+  background:#fbfdff;
+}
+.actions{
+  display:flex;
+  gap:8px;
+}
+button.danger{
+  background:#fff0f0;
+  border:1px solid #fcc;
+}
